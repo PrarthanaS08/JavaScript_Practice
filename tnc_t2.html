@@ -1,0 +1,35 @@
+<!-- Task 2: Toggle Text. Create a button labeled "Show" and a hidden <p> tag. Clicking the button should make
+        the paragraph appear and change the button's text to "Hide" (and vice versa -->
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Toggle Text</title>
+</head>
+<body>
+
+    <button id="toggleButton">Show</button>
+
+    <p id="message" style="display: none;">
+        Welcome to JavaScript!
+    </p>
+
+    <script>
+        let button = document.getElementById("toggleButton");
+        let paragraph = document.getElementById("message");
+
+        button.addEventListener("click", function() {
+
+            if (paragraph.style.display === "none") {
+                paragraph.style.display = "block";
+                button.textContent = "Hide";
+            } else {
+                paragraph.style.display = "none";
+                button.textContent = "Show";
+            }
+
+        });
+    </script>
+
+</body>
+</html>

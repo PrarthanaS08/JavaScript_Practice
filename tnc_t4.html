@@ -1,0 +1,37 @@
+<!-- Task 4: Simple Click Counter. Display a number starting at 0 and two buttons: "+" and "-". Clicking "+"
+        increases the number by 1, and clicking "-" decreases it by 1. -->
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Click Counter</title>
+</head>
+<body>
+
+    <h2>Simple Counter</h2>
+
+    <h1 id="count">0</h1>
+
+    <button id="increase">+</button>
+    <button id="decrease">-</button>
+
+    <script>
+        let count = 0;
+
+        let display = document.getElementById("count");
+        let increase = document.getElementById("increase");
+        let decrease = document.getElementById("decrease");
+
+        increase.addEventListener("click", function() {
+            count++;
+            display.textContent = count;
+        });
+
+        decrease.addEventListener("click", function() {
+            count--;
+            display.textContent = count;
+        });
+    </script>
+
+</body>
+</html>

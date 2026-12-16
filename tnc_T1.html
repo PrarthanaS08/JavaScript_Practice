@@ -1,0 +1,28 @@
+<!-- Text & Content Updates
+Tests document.querySelector() / getElementById(), .addEventListener("click"), and .textContent. -->
+
+<!-- Task 1: Hello Button. Create a <p> tag with "Hello" and a button. When the button is clicked, 
+            change the paragraph text to "Goodbye!". -->
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Hello Button</title>
+</head>
+<body>
+
+    <p id="message">Hello</p>
+
+    <button id="myButton">Click Me</button>
+
+    <script>
+        let paragraph = document.getElementById("message");
+        let button = document.getElementById("myButton");
+
+        button.addEventListener("click", function() {
+            paragraph.textContent = "Goodbye!";
+        });
+    </script>
+
+</body>
+</html>

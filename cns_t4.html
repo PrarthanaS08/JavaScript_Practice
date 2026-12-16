@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Light Dark Mode</title>
+</head>
+<body>
+
+    <h2>Light and Dark Mode</h2>
+
+    <p>Welcome to my JavaScript webpage!</p>
+
+    <button id="modeButton">Dark Mode</button>
+
+    <script>
+        let button = document.getElementById("modeButton");
+
+        let isDark = false;
+
+        button.addEventListener("click", function() {
+
+            if (isDark === false) {
+
+                document.body.style.backgroundColor = "#222";
+                document.body.style.color = "white";
+
+                button.textContent = "Light Mode";
+
+                isDark = true;
+
+            } else {
+
+                document.body.style.backgroundColor = "white";
+                document.body.style.color = "black";
+
+                button.textContent = "Dark Mode";
+
+                isDark = false;
+
+            }
+
+        });
+    </script>
+
+</body>
+</html>

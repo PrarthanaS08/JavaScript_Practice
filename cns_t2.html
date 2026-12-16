@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Text Highlighter</title>
+</head>
+<body>
+
+    <p id="message">Welcome to JavaScript DOM!</p>
+
+    <button id="highlight">Highlight Text</button>
+
+    <script>
+        let paragraph = document.getElementById("message");
+        let button = document.getElementById("highlight");
+
+        button.addEventListener("click", function() {
+            paragraph.style.color = "yellow";
+            paragraph.style.backgroundColor = "black";
+        });
+    </script>
+
+</body>
+</html>

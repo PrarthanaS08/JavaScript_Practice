@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Font Size Adjuster</title>
+</head>
+<body>
+
+    <p id="text" style="font-size: 16px;">
+        JavaScript is interesting to learn!
+    </p>
+
+    <button id="bigger">Make Bigger</button>
+
+    <script>
+        let paragraph = document.getElementById("text");
+        let button = document.getElementById("bigger");
+
+        button.addEventListener("click", function() {
+
+            let currentSize = parseFloat(paragraph.style.fontSize);
+
+            paragraph.style.fontSize = (currentSize + 2) + "px";
+
+        });
+    </script>
+
+</body>
+</html>
